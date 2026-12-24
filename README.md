@@ -1,2 +1,5 @@
-# codeaibc-laibagulzar-furnia-furniture
-furnia-furniture by laiba gulzar
+# furnia-furniture
+
+Built by **laiba gulzar** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/laibagulzar/furnia-furniture/
